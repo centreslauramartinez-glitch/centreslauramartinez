@@ -1,0 +1,22 @@
+/* Minimal social links and one-tap WhatsApp booking */
+.social-links{display:flex;justify-content:center;align-items:center;gap:15px;margin-top:12px;padding:0 4px}
+.social-link{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;color:#c7aa6b;opacity:.82;transition:opacity .2s ease,transform .2s ease}
+.social-link:hover{opacity:1;transform:translateY(-2px)}
+.social-link svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.social-link svg .dot{fill:currentColor;stroke:none}
+.whatsapp-quick{position:fixed;z-index:1000;right:22px;bottom:22px;display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 5px 18px rgba(0,0,0,.2);transition:transform .2s ease,box-shadow .2s ease}
+.has-christmas-float .whatsapp-quick{bottom:94px}
+.whatsapp-quick:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(0,0,0,.24)}
+.whatsapp-quick:focus-visible,.social-link:focus-visible,.common-language-switch a:focus-visible{outline:2px solid #927956;outline-offset:4px}
+.whatsapp-quick svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.common-language-switch{display:flex;gap:10px;justify-content:flex-end;margin:0 0 18px;font:600 .72rem/1.5 Montserrat,Arial,sans-serif;letter-spacing:.1em}
+.common-language-switch a{opacity:.56}.common-language-switch a.active{opacity:1;color:#927956}
+@media(max-width:700px){.whatsapp-quick{right:15px;bottom:15px;width:52px;height:52px}.has-christmas-float .whatsapp-quick{bottom:15px}.social-links{justify-content:center}.common-language-switch{justify-content:flex-start}}
+
+/* Services, bilingual home parity and laser emphasis */
+.nav-side .laser-nav{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border:1px solid rgba(199,170,107,.72);border-radius:999px;color:#927956;font-size:.8rem;letter-spacing:.1em;background:rgba(199,170,107,.08);transition:background .2s ease,transform .2s ease}.nav-side .laser-nav:hover{background:rgba(199,170,107,.17);transform:translateY(-1px)}
+.skin-card.laser-card{grid-column:1/-1;min-height:250px}.skin-card.laser-card img{object-position:center 42%}
+.services-section{padding:110px 0;background:#f7f4ef;color:#302a23}.services-heading{display:grid;grid-template-columns:1fr 1.2fr;gap:12px 40px;align-items:end;margin-bottom:42px}.services-heading .eyebrow{grid-column:1/-1}.services-heading h2{margin:0;font:400 clamp(2.4rem,5vw,4.2rem)/.98 'Cormorant Garamond',Georgia,serif}.services-heading h2 em{color:#927956}.services-heading>p{max-width:560px;margin:0;color:#6d665e;font-size:.95rem;line-height:1.75}.services-groups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.service-group{padding:28px 30px;background:#fff;border:1px solid rgba(146,121,86,.18)}.service-group h3{margin:0 0 16px;color:#927956;font:500 1.65rem/1.1 'Cormorant Garamond',Georgia,serif}.service-item{border-top:1px solid #e8e1d7;padding:15px 0}.service-item summary{position:relative;padding-right:24px;cursor:pointer;list-style:none;color:#332d26;font-size:.9rem;font-weight:600;line-height:1.45}.service-item summary::-webkit-details-marker{display:none}.service-item summary:after{content:'+';position:absolute;right:0;top:0;color:#927956;font-size:1.15rem;font-weight:400}.service-item[open] summary:after{content:'−'}.service-item p{margin:10px 0 0;color:#71695f;font-size:.83rem;line-height:1.7}.laser-service-group{grid-column:1/-1;border-color:rgba(146,121,86,.45);background:#f1ece4}.laser-service-group h3{font-size:2rem}.services-note{max-width:900px;margin:24px 0 0;color:#756e66;font-size:.75rem;line-height:1.7}
+@media(max-width:800px){.services-section{padding:78px 0}.services-heading{grid-template-columns:1fr;gap:18px}.services-groups{grid-template-columns:1fr}.laser-service-group{grid-column:auto}.skin-card.laser-card{min-height:300px}}
+@media(max-width:500px){.service-group{padding:22px 18px}.nav-side .laser-nav{padding:9px 13px}}
